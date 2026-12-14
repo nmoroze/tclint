@@ -255,7 +255,7 @@ async def test_config(client: pytest_lsp.LanguageClient, tmp_path_factory):
             text_document=lsp.TextDocumentIdentifier(uri=doc_foo.as_uri())
         )
     )
-    assert results.items == []
+    assert list(results.items) == []
 
 
 @pytest.mark.asyncio
